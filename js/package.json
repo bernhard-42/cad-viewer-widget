@@ -5,7 +5,7 @@
   "license": "MIT",
   "author": {
     "name": "Bernhard Walter",
-    "email": "b_waltrer@arcor.de"
+    "email": "b_walter@arcor.de"
   },
   "main": "lib/index.js",
   "style": "style/index.css",
@@ -23,13 +23,16 @@
   "files": [
     "lib/**/*.js",
     "dist/*.js",
-    "style/*.css"
+    "style/*.css",
+    "*.LICENSE",
+    "*.THIRD_PARTY_LICENSES"
   ],
   "scripts": {
     "clean": "rimraf dist/ && rimraf ../cad_viewer_widget/labextension/ && rimraf ../cad_viewer_widget/nbextension",
     "prepublish": "yarn run clean && yarn run build:prod",
-    "build": "webpack --mode=development && yarn run build:labextension:dev",
-    "build:prod": "webpack --mode=production && yarn run build:labextension",
+    "build": "webpack --mode=development && yarn run build:labextension:dev && yarn run copy:licenses",
+    "build:prod": "webpack --mode=production && yarn run build:labextension && yarn run copy:licenses",
+    "copy:licenses": "node scripts/copy-licenses.cjs",
     "build:labextension": "jupyter labextension build .",
     "build:labextension:dev": "jupyter labextension build --development True | sed '/^WARNING/,/^$/d'",
     "watch": "webpack --watch --mode=development",

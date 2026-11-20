@@ -2,6 +2,12 @@
 
 Up to 4.1.5 the release notes are the commit log.
 
+## unreleased
+
+- **Fixes**
+    - The npm package and the labextension carry the license texts of the code they bundle: the widget's own, three-cad-viewer (MIT) with three.js (MIT), postprocessing (Zlib) and n8ao (CC0), and ocp-viewer-core (Apache-2.0)
+    - The npm package names the author's email address correctly
+
 ## v4.3.0 (2026-11-20)
 
 - **Features**

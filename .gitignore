@@ -16,3 +16,8 @@ cad_viewer_widget/labextension/
 .DS_Store
 TODO
 cad_viewer_widget/_version.py
+
+# Copied by js/scripts/copy-licenses.cjs at every build, not sources of ours
+js/LICENSE
+js/*.LICENSE
+js/*.THIRD_PARTY_LICENSES
