@@ -2904,10 +2904,10 @@ object-assign@^4.0.1, object-assign@^4.1.1:
   resolved "https://registry.yarnpkg.com/object-assign/-/object-assign-4.1.1.tgz#2109adc7965887cfc05cbbd442cac8bfbb360863"
   integrity sha512-rJgTQnkUnH1sFw8yT6VSU3zD3sWmu6sZhIseY8VX+GRu3P6F7Fu+JNDoXfklElbLJSnc3FUQHVe4cU5hj+BcUg==
 
-ocp-viewer-core@1.2.0:
-  version "1.2.0"
-  resolved "https://registry.yarnpkg.com/ocp-viewer-core/-/ocp-viewer-core-1.2.0.tgz#5cd20ceb7112d17700269ebe3e28e463bbed0c26"
-  integrity sha512-gSVCrwqXziMa4V2XHJBEyDw+rw4Dy2WqgcuumGZA9dxSsHNlxZSob0vYTWLoB6Cmp084zeZ4kF76idaOYRz1Nw==
+ocp-viewer-core@1.3.0:
+  version "1.3.0"
+  resolved "https://registry.yarnpkg.com/ocp-viewer-core/-/ocp-viewer-core-1.3.0.tgz#bc11f71a69a9aeabf974be9a0033695616fb98e6"
+  integrity sha512-Qdd7y/f/WTYwBGs54DDP8CLejpxRFWB8fv5kZnh9m8Mg+vYk2rmgRVIieF4O1g5O2x5wSo9OAXGG2imX8ovzCA==
 
 once@^1.3.0:
   version "1.4.0"
@@ -3473,10 +3473,10 @@ terser@^5.31.1:
     commander "^2.20.0"
     source-map-support "~0.5.20"
 
-three-cad-viewer@5.2.1:
-  version "5.2.1"
-  resolved "https://registry.yarnpkg.com/three-cad-viewer/-/three-cad-viewer-5.2.1.tgz#bf45b8dc95ddf2721ea06394304f1a0b3d6ec02a"
-  integrity sha512-Kf/Sa8KasGfkzJPnw4SnN9HGldLEbDe1Ir+HQjRAO5pI60EoPN1/2ddn1VCyNx3wxiis8c9dEb5Rvg2dKZmcsQ==
+three-cad-viewer@5.2.2:
+  version "5.2.2"
+  resolved "https://registry.yarnpkg.com/three-cad-viewer/-/three-cad-viewer-5.2.2.tgz#95e4147d9e64669558154f44c995f63ebd64dfd1"
+  integrity sha512-QWPf//8QV0GnI15xzrQjTd1NrPM8b40Wv8Om6f+1XG/kyMcr903KZYNuc1Sm7lrUX9P5U9mDMpHppaD+cqvV/w==
   dependencies:
     n8ao "1.10.1"
     postprocessing "6.39.6"

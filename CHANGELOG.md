@@ -2,7 +2,11 @@
 
 Up to 4.1.5 the release notes are the commit log.
 
-## unreleased
+## v4.4.0 (2026-12-01)
+
+- **Changes**
+    - `js/package.json` requires `ocp-viewer-core` 1.3.0 (was 1.2.0), whose peer range is three-cad-viewer `>=5.2.2 <5.3.0`, and three-cad-viewer 5.2.2 (was 5.2.1). Nothing changes in the widget: ocp-viewer-core 1.3 adds the MCP server for agents to the other viewers, and three-cad-viewer 5.2.2 changes only `captureView`, which the widget does not use. The minor follows ocp-viewer-core's, whose major.minor jupyter-cadquery's Python side has to match
+    - The npm package declares the license `BSD-3-Clause`, the license text the repository and the Python package carry; it said `MIT`
 
 - **Fixes**
     - The npm package and the labextension carry the license texts of the code they bundle: the widget's own, three-cad-viewer (MIT) with three.js (MIT), postprocessing (Zlib) and n8ao (CC0), and ocp-viewer-core (Apache-2.0)
